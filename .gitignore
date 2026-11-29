@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# FoodLens generated artifacts
+data/
+member1_outputs/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+.env
