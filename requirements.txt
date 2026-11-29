@@ -1,0 +1,11 @@
+datasets
+huggingface_hub
+numpy
+pandas
+Pillow
+matplotlib
+seaborn
+scikit-learn
+tqdm
+torch
+torchvision
