@@ -224,7 +224,9 @@ __marimo__/
 
 # FoodLens generated artifacts
 data/
-member1_outputs/
+member1_outputs/__pycache__/
+member1_outputs/*.pt
+member1_outputs/*.pth
 checkpoints/
 *.pt
 *.pth
