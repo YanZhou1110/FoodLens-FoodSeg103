@@ -1,0 +1,19 @@
+{
+  "model": "segformer-b1",
+  "loss": "ce",
+  "epochs": 40,
+  "batch_size": 8,
+  "size": 384,
+  "lr": 6e-05,
+  "weight_decay": 0.01,
+  "workers": 4,
+  "seed": 42,
+  "data": "member1_outputs",
+  "out": "segmentation/runs",
+  "name": "segformer-b1_ce_384",
+  "resume": false,
+  "overfit": null,
+  "no_pretrained": false,
+  "device": "mps",
+  "parameters": 13703976
+}

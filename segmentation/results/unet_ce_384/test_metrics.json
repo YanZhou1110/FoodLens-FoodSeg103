@@ -1,0 +1,25 @@
+{
+  "run": "unet_ce_384",
+  "model": "unet",
+  "size": 384,
+  "best_epoch": 39,
+  "images": 2129,
+  "test": {
+    "miou": 0.24794696435299682,
+    "miou_foreground": 0.24148750744031883,
+    "mdice": 0.3463456104566515,
+    "mdice_foreground": 0.34043955044195146,
+    "pixel_accuracy": 0.749282956123352,
+    "classes_evaluated": 104
+  },
+  "validation": {
+    "miou": 0.2827243851624771,
+    "miou_foreground": 0.2758195745779943,
+    "mdice": 0.38171267083316096,
+    "mdice_foreground": 0.3754570567249239,
+    "pixel_accuracy": 0.7518871426582336,
+    "classes_evaluated": 93
+  },
+  "parameters": 24525096,
+  "weights_mb": 98.251263
+}

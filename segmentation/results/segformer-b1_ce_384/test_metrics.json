@@ -1,0 +1,25 @@
+{
+  "run": "segformer-b1_ce_384",
+  "model": "segformer-b1",
+  "size": 384,
+  "best_epoch": 38,
+  "images": 2129,
+  "test": {
+    "miou": 0.3361869935983234,
+    "miou_foreground": 0.3305804429866993,
+    "mdice": 0.4581693242084877,
+    "mdice_foreground": 0.4533468593996466,
+    "pixel_accuracy": 0.7771163582801819,
+    "classes_evaluated": 104
+  },
+  "validation": {
+    "miou": 0.38078826579256353,
+    "miou_foreground": 0.37494835468917925,
+    "mdice": 0.5045407271148931,
+    "mdice_foreground": 0.49961965024791616,
+    "pixel_accuracy": 0.7814540863037109,
+    "classes_evaluated": 93
+  },
+  "parameters": 13703976,
+  "weights_mb": 54.886877
+}
