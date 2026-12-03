@@ -1,0 +1,45 @@
+{
+  "model": "resnet50",
+  "args": {
+    "model": "resnet50",
+    "epochs": 30,
+    "batch_size": 64,
+    "size": 224,
+    "lr": 0.0003,
+    "wd": 0.0001,
+    "workers": 8,
+    "pos_weight": false,
+    "patience": 100,
+    "aug": "strong",
+    "loss": "bce",
+    "head_mult": 10.0,
+    "tag": "full"
+  },
+  "best_val_mAP": 0.46218045246995326,
+  "val": {
+    "threshold": 0.2,
+    "micro_precision": 0.6093276801938219,
+    "micro_recall": 0.5588888888888889,
+    "micro_f1": 0.5830194146624166,
+    "macro_precision": 0.4439570996683643,
+    "macro_recall": 0.37003915381010344,
+    "macro_f1": 0.382307891424434,
+    "mAP_macro": 0.46218045246995326,
+    "mAP_micro": 0.6151623222108866,
+    "n_classes_present": 92
+  },
+  "test": {
+    "threshold": 0.2,
+    "micro_precision": 0.6024486349563749,
+    "micro_recall": 0.5575670747590519,
+    "micro_f1": 0.5791396103896104,
+    "macro_precision": 0.4737422095834473,
+    "macro_recall": 0.37111018770763204,
+    "macro_f1": 0.39866929009020985,
+    "mAP_macro": 0.4092472125301573,
+    "mAP_micro": 0.6123228215676706,
+    "n_classes_present": 103
+  },
+  "test_images_per_sec": 526.8627975467709,
+  "params_M": 23.719079
+}

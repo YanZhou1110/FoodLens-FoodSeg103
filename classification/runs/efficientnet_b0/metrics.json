@@ -1,0 +1,41 @@
+{
+  "model": "efficientnet_b0",
+  "args": {
+    "model": "efficientnet_b0",
+    "epochs": 20,
+    "batch_size": 64,
+    "size": 224,
+    "lr": 0.0003,
+    "wd": 0.0001,
+    "workers": 8,
+    "pos_weight": false,
+    "patience": 5
+  },
+  "best_val_mAP": 0.4220462159691049,
+  "val": {
+    "threshold": 0.4,
+    "micro_precision": 0.6674364896073903,
+    "micro_recall": 0.4816666666666667,
+    "micro_f1": 0.5595353339787028,
+    "macro_precision": 0.4271742425074545,
+    "macro_recall": 0.2857450283809124,
+    "macro_f1": 0.3192041226463543,
+    "mAP_macro": 0.4220462159691049,
+    "mAP_micro": 0.5836021648491059,
+    "n_classes_present": 92
+  },
+  "test": {
+    "threshold": 0.4,
+    "micro_precision": 0.6457784799017027,
+    "micro_recall": 0.47916123990622556,
+    "micro_f1": 0.5501308411214952,
+    "macro_precision": 0.4234569601439049,
+    "macro_recall": 0.26064744492016456,
+    "macro_f1": 0.3051217886858242,
+    "mAP_macro": 0.3596708736320909,
+    "mAP_micro": 0.5750078892229513,
+    "n_classes_present": 103
+  },
+  "test_images_per_sec": 497.9661946094107,
+  "params_M": 4.139491
+}
