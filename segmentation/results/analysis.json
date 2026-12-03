@@ -1,0 +1,47 @@
+{
+  "mean_iou_by_training_images": {
+    "U-Net": {
+      "1-9": 0.002,
+      "10-24": 0.042,
+      "25-99": 0.209,
+      "100-299": 0.347,
+      "300+": 0.481
+    },
+    "SegFormer-B1": {
+      "1-9": 0.063,
+      "10-24": 0.153,
+      "25-99": 0.334,
+      "100-299": 0.424,
+      "300+": 0.525
+    }
+  },
+  "spearman_iou_vs_training_images": {
+    "U-Net": 0.773,
+    "SegFormer-B1": 0.643
+  },
+  "ingredients_with_iou_below_0.01": {
+    "U-Net": 25,
+    "SegFormer-B1": 12
+  },
+  "pixel_errors": {
+    "U-Net": {
+      "food_predicted_as_background": 0.10445310683766341,
+      "background_predicted_as_food": 0.0673303564946702,
+      "food_predicted_as_other_food": 0.8282165366676664
+    },
+    "SegFormer-B1": {
+      "food_predicted_as_background": 0.10975135498468595,
+      "background_predicted_as_food": 0.08194496563469544,
+      "food_predicted_as_other_food": 0.8083036793806186
+    }
+  },
+  "ingredients_where_best_beats_other": 86,
+  "images_where_best_beats_other": 0.8482855800845467,
+  "classes_per_group": {
+    "1-9": 11,
+    "10-24": 18,
+    "25-99": 31,
+    "100-299": 23,
+    "300+": 20
+  }
+}
