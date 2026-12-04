@@ -1,0 +1,31 @@
+missed,predicted_instead,count
+pork,chicken duck,39
+pork,steak,29
+steak,pork,28
+chicken duck,steak,25
+cake,bread,23
+pie,bread,23
+steak,chicken duck,22
+chicken duck,pork,22
+fish,chicken duck,21
+sauce,ice cream,20
+pie,chicken duck,20
+bread,potato,19
+steak,potato,17
+sauce,cheese butter,17
+cilantro mint,chicken duck,17
+ice cream,cheese butter,16
+chicken duck,potato,16
+bread,cake,15
+cheese butter,ice cream,15
+pork,potato,15
+chicken duck,cheese butter,14
+orange,lemon,14
+sauce,chicken duck,13
+bread,cheese butter,12
+steak,onion,12
+sauce,pork,11
+fried meat,chicken duck,11
+cake,ice cream,11
+potato,chicken duck,11
+other ingredients,cheese butter,11
