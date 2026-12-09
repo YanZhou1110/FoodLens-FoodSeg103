@@ -1,0 +1,74 @@
+{
+  "U-Net": {
+    "miou": 0.2479469643529968,
+    "region_size": {
+      "0%-2%": {
+        "regions": 479,
+        "mean_pixel_recall": 0.2001107788651798
+      },
+      "2%-5%": {
+        "regions": 1112,
+        "mean_pixel_recall": 0.4104280564868629
+      },
+      "5%-15%": {
+        "regions": 3229,
+        "mean_pixel_recall": 0.5718882184942133
+      },
+      "15%-100%": {
+        "regions": 2858,
+        "mean_pixel_recall": 0.5671553356136025
+      }
+    },
+    "food_area_error_points": {
+      "mean": 2.5179408511266375,
+      "median": 1.240370008680558
+    },
+    "ingredient_area_error_points": 6.555776929224642,
+    "mean_true_ingredient_share": 14.684907555983816,
+    "largest_ingredient_correct": 0.5317050258337247,
+    "ingredients_from_mask": {
+      "micro_precision": 0.4459645430259856,
+      "micro_recall": 0.7175045584787705,
+      "micro_f1": 0.5500474264889421,
+      "macro_f1": 0.33936598124997436
+    }
+  },
+  "SegFormer-B1": {
+    "miou": 0.3361869935983235,
+    "region_size": {
+      "0%-2%": {
+        "regions": 479,
+        "mean_pixel_recall": 0.24634574504947043
+      },
+      "2%-5%": {
+        "regions": 1112,
+        "mean_pixel_recall": 0.47904425483272794
+      },
+      "5%-15%": {
+        "regions": 3229,
+        "mean_pixel_recall": 0.6304098401842552
+      },
+      "15%-100%": {
+        "regions": 2858,
+        "mean_pixel_recall": 0.6197296034927892
+      }
+    },
+    "food_area_error_points": {
+      "mean": 2.513923125403652,
+      "median": 1.187472873263884
+    },
+    "ingredient_area_error_points": 6.066127595037273,
+    "mean_true_ingredient_share": 14.684907555983816,
+    "largest_ingredient_correct": 0.5683419445749178,
+    "ingredients_from_mask": {
+      "micro_precision": 0.567187966928977,
+      "micro_recall": 0.7415993748371972,
+      "micro_f1": 0.6427724784105661,
+      "macro_f1": 0.481787351152002
+    }
+  },
+  "miou_gain_95_interval": [
+    0.0755837416667585,
+    0.10183060292446036
+  ]
+}

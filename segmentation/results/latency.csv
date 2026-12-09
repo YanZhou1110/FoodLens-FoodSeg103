@@ -1,0 +1,5 @@
+run,device,median_ms,p95_ms
+unet_ce_384,cpu,153.4,156.2
+unet_ce_384,mps,28.9,29.3
+segformer-b1_ce_384,cpu,192.5,193.8
+segformer-b1_ce_384,mps,26.2,26.6
