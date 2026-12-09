@@ -25,4 +25,19 @@ batch = next(iter(train))
 - Member 4: app/ — Streamlit inference and model operations.
 - All: report/ and presentation.
 
-Members 2 and 3 can develop models in parallel; use validation for tuning and test only for final evaluation. Do not commit raw data, credentials or large checkpoints. Record dependencies and model configurations. Member 1 EDA is executed: 7,070 unique images (4,446 train, 495 validation, 2,129 test); 48 exact duplicates removed, zero invalid records and zero metadata/mask label mismatches. Model training results are pending.
+Members 2 and 3 can develop models in parallel; use validation for tuning and test only for final evaluation. Do not commit raw data, credentials or large checkpoints. Record dependencies and model configurations. Member 1 EDA is executed: 7,070 unique images (4,446 train, 495 validation, 2,129 test); 48 exact duplicates removed, zero invalid records and zero metadata/mask label mismatches. Classification and segmentation training code, evaluation results and figures are included in their respective directories.
+
+## Run the application
+
+Use Python 3.11 or 3.12 and run from this folder:
+
+```sh
+python -m pip install -r app/requirements.txt
+python -m streamlit run app/app.py --server.maxUploadSize 10
+```
+
+Upload a JPEG or PNG. The first prediction downloads the released ResNet50 and SegFormer-B1 checkpoints from Google Drive and verifies their SHA-256 hashes. Internet access is required for the first download. See [app/README.md](app/README.md) for offline checkpoint locations, environment options and deployment guidance. Use the app requirements for inference; root requirements cover the data and training workflows.
+
+## Submission contents
+
+The source ZIP contains the tracked repository files: EDA notebook, shared data manifest and class mapping, classification and segmentation training/inference code, evaluation outputs, and the Streamlit application. It excludes raw images, model weights, local environments and Git history. The final report and presentation are maintained separately by the team and should accompany this source ZIP if required by the submission rubric.

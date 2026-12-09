@@ -1,0 +1,7 @@
+streamlit>=1.50,<2
+torch>=2.6,<3
+torchvision>=0.21,<1
+transformers==5.26.0
+numpy>=1.26,<3
+Pillow>=10,<14
+gdown>=5,<6
